@@ -513,7 +513,7 @@ ul {
         
     }
     .footer-grid {
-        gap: 3rem;
+        gap: 1rem;
     }
 }
 .cri {
@@ -521,6 +521,7 @@ ul {
     width: 1.5rem;
     margin-top: 0.9rem;
 }
+
 
 
 
